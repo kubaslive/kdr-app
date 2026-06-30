@@ -1,0 +1,13 @@
+{
+  "collections": [
+    {
+      "name": "incidents",
+      "description": "Zdarzenia ratownicze z KDR",
+      "fields": [
+        { "name": "numerEwid", "type": "string" },
+        { "name": "userId", "type": "string", "description": "ID u\u017cytkownika zapisuj\u0105cego" },
+        { "name": "createdAt", "type": "timestamp" }
+      ]
+    }
+  ]
+}

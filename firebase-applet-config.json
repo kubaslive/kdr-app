@@ -1,0 +1,10 @@
+{
+  "projectId": "wirtualny-instruktor",
+  "appId": "1:447043866270:web:019ac74550cf1f1581f58f",
+  "apiKey": "AIzaSyDrLV06tH6h2xgbmQmTZmZA60v4aAizdQU",
+  "authDomain": "wirtualny-instruktor.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-kartazdarzeniakd-5b1e51e6-4429-42af-b227-152b92fc51e6",
+  "storageBucket": "wirtualny-instruktor.firebasestorage.app",
+  "messagingSenderId": "447043866270",
+  "measurementId": ""
+}
